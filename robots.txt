@@ -1,0 +1,11 @@
+# robots.txt для сайта Московский Ритуалист
+
+User-agent: *
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /auth/
+Allow: /
+
+# Указываем sitemap
+Sitemap: https://mosritualist.ru/sitemap.xml
+Host: https://mosritualist.ru
